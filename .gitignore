@@ -1,0 +1,28 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build output
+dist/
+build/
+out/
+target/
+
+# Logs and local env
+*.log
+.env
+.env.local
+
+# WorkBuddy project data
+.workbuddy/
